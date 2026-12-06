@@ -1,16 +1,16 @@
 # US Hardware Engineering Jobs
 
-Open hardware engineering roles at US employers: 111 hardware engineering roles at 55 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering).** Last updated 2026-12-05.
+Open hardware engineering roles at US employers: 113 hardware engineering roles at 56 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering).** Last updated 2026-12-06.
 
-All 111 are listed below. Browse the newest on [warmada.com/jobs/hardware-engineering](https://warmada.com/jobs/hardware-engineering?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering).
+All 113 are listed below. Browse the newest on [warmada.com/jobs/hardware-engineering](https://warmada.com/jobs/hardware-engineering?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering).
 
-**By city:** New York (7) · San Francisco (13) · Seattle (1) · Boston (1) · Austin (12) · Chicago (1) · Los Angeles (3) · Denver (1) · San Diego (1) · Remote (2) · Elsewhere in the US (69)
+**By city:** New York (8) · San Francisco (13) · Seattle (1) · Boston (1) · Austin (12) · Chicago (1) · Los Angeles (3) · Denver (1) · San Diego (2) · Remote (2) · Elsewhere in the US (69)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when keywords in its title say it is a hardware engineering role, so one can land on the wrong list. A role in several cities is listed once, under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## New York (7)
+## New York (8)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Peloton](https://warmada.com/companies/peloton?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Field Quality Engineer III | New York, New York | Dec 4 | [Apply](https://careers.onepeloton.com/en/all-jobs/?gh_jid=8399975) · [Find the hiring manager](https://warmada.com/job/peloton-field-quality-engineer-iii-661fd60f-81ec-445d-a161-403c4e7cb965?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | Brightcore Energy | Sr. HVAC Mechanical Engineer | Armonk, NY; Brooklyn, NY; Northeast Region (USA) | Dec 4 | [Apply](https://job-boards.greenhouse.io/brightcoreenergy/jobs/5317308007) · [Find the hiring manager](https://warmada.com/job/brightcore-energy-sr-hvac-mechanical-engineer-db1212e3-8e60-4cd5-b822-e0e69833056b?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [DLR Group](https://warmada.com/companies/dlr-group?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Electrical Engineer | New York, New York, United States | Dec 3 | [Apply](https://job-boards.greenhouse.io/dlrgroup/jobs/5488976008) · [Find the hiring manager](https://warmada.com/job/dlr-group-electrical-engineer-89eb0fac-0b28-4c67-a9c8-3aafd0e7633d?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
+| [Podium Automation](https://warmada.com/companies/podium-automation?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Electrical Engineer Intern (Summer 2027) | New York City | Dec 3 | [Apply](https://jobs.ashbyhq.com/podium-automation/3350ce06-fbc8-41ad-9d72-06ee67929e0b) · [Find the hiring manager](https://warmada.com/job/podium-automation-electrical-engineer-intern-summer-2027-150d366b-88fc-4fcc-b2c6-f9e9b84d68c2?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [CoreWeave](https://warmada.com/companies/coreweave?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Staff Mechanical Engineer | San Francisco, CA/Bellevue, WA/Manhattan, NY/Livingston, NJ/Richmond, VA | Nov 25 | [Apply](https://coreweave.com/careers/job?4732168006&board=coreweave&gh_jid=4732168006) · [Find the hiring manager](https://warmada.com/job/coreweave-staff-mechanical-engineer-de3984cb-1ec3-4560-80be-0e8d12c8dab2?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Justworks](https://warmada.com/companies/justworks?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Senior Database Reliability Engineer | New York, New York | Nov 24 | [Apply](https://boards.greenhouse.io/justworks/jobs/8393878?gh_jid=8393878) · [Find the hiring manager](https://warmada.com/job/justworks-senior-database-reliability-engineer-194b6d29-e52d-4558-a58b-9b6d030757e7?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 
@@ -80,7 +81,7 @@ A bad listing? Email hello@warmada.com with the link.
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Electrical Design Engineer, Manufacturing | Los Angeles, CA | Dec 4 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5500809008) · [Find the hiring manager](https://warmada.com/job/general-matter-electrical-design-engineer-manufacturing-aacc4e8d-aa89-4d14-ad4c-abaf66e10697?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
-| [GrayMatter Robotics](https://warmada.com/companies/graymatter-robotics?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Robotics Engineering Intern: Systems &amp; Applications - Winter '27 - January Start | Los Angeles - HQ | Nov 23 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b) · [Find the hiring manager](https://warmada.com/job/graymatter-robotics-robotics-engineering-intern-systems-and-applications-winter-d45a6fde-cf14-4e5b-b4d1-b7632bc9a266?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
+| GrayMatter Robotics | Robotics Engineering Intern: Systems &amp; Applications - Winter '27 - January Start | Los Angeles - HQ | Nov 23 | [Apply](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b) · [Find the hiring manager](https://warmada.com/job/graymatter-robotics-robotics-engineering-intern-systems-and-applications-winter-d45a6fde-cf14-4e5b-b4d1-b7632bc9a266?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Design Reliability Engineer (New Grad) | Los Angeles, CA | Nov 23 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5492316008) · [Find the hiring manager](https://warmada.com/job/general-matter-design-reliability-engineer-new-grad-2ec95be6-ae1d-4e12-88c3-ab036d4dce59?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 
 ## Denver (1)
@@ -89,10 +90,11 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [Rowan Digital Infrastructure](https://warmada.com/companies/rowan-digital-infrastructure?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Electrical Engineering Manager | Denver, CO Office | Nov 24 | [Apply](https://jobs.ashbyhq.com/rowan/183a32d0-6c4f-430d-9157-9b15a04a9a62) · [Find the hiring manager](https://warmada.com/job/rowan-digital-infrastructure-electrical-engineering-manager-9ae4ed1d-51e7-4b72-9ee7-c7b6e6f49556?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 
-## San Diego (1)
+## San Diego (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| HavocAI | Drone Integration Engineer | San Diego | Dec 4 | [Apply](https://jobs.ashbyhq.com/havocai/f1ffb16f-b392-4964-8bd3-b2b09956fa13) · [Find the hiring manager](https://warmada.com/job/havocai-drone-integration-engineer-1b97b89f-b938-43f9-a79c-be919d6acc5b?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | HavocAI | Drone Integration Engineer | San Diego | Dec 2 | [Apply](https://jobs.ashbyhq.com/havocai/dd4aad04-4a12-4faf-b149-bd84a7e4cdf6) · [Find the hiring manager](https://warmada.com/job/havocai-drone-integration-engineer-f7fb655d-f62d-4803-a50d-96c33fbf2e4e?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 
 ## Remote (2)
