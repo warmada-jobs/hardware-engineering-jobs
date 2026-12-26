@@ -1,10 +1,10 @@
 # US Hardware Engineering Jobs
 
-Open hardware engineering roles at US employers: 583 hardware engineering roles at 129 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering).** Last updated 2026-12-25.
+Open hardware engineering roles at US employers: 541 hardware engineering roles at 123 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering).** Last updated 2026-12-26.
 
-**Showing the 500 newest of 583.** All 583 are in [the JSON](https://warmada.com/lists/hardware-engineering.json). Browse the newest on [warmada.com/jobs/hardware-engineering](https://warmada.com/jobs/hardware-engineering?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering).
+**Showing the 500 newest of 541.** All 541 are in [the JSON](https://warmada.com/lists/hardware-engineering.json). Browse the newest on [warmada.com/jobs/hardware-engineering](https://warmada.com/jobs/hardware-engineering?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering).
 
-**By city:** New York (8) · San Francisco (27) · Seattle (10) · Boston (2) · Austin (19) · Los Angeles (17) · Denver (1) · Washington, DC (4) · Atlanta (2) · Dallas (2) · Houston (5) · San Diego (3) · Remote (5) · Elsewhere in the US (478)
+**By city:** New York (8) · San Francisco (24) · Seattle (10) · Boston (2) · Austin (17) · Los Angeles (15) · Denver (1) · Washington, DC (4) · Atlanta (2) · Dallas (2) · Houston (5) · San Diego (2) · Remote (5) · Elsewhere in the US (444)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday, SuccessFactors, Recruitee, Gem, Breezy, Teamtailor and Rippling every day and keeps the postings that name a US location. A role is on this list when keywords in its title match hardware engineering, so one can land on the wrong list. A posting that names several cities is listed under the first of them. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -14,8 +14,8 @@ A bad listing? Email hello@warmada.com with the link.
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Savvy](https://warmada.com/companies/savvy?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Senior Agent Harness Engineer | NYC Office | Dec 25 | [Apply](https://jobs.ashbyhq.com/savvy/14acb822-9ce3-48b1-9476-3fc215f9c9ef) · [Find the hiring manager](https://warmada.com/job/savvy-senior-agent-harness-engineer-417a9054-97f0-4252-aeb2-029f94ec67e0?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Memorial Sloan Kettering Cancer Center](https://warmada.com/companies/memorial-sloan-kettering-cancer-center?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Manager, Mechanical Engineer | New York, NY | Dec 25 | [Apply](https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Manager--Mechanical-Engineer_103836-1) · [Find the hiring manager](https://warmada.com/job/memorial-sloan-kettering-cancer-center-manager-mechanical-engineer-a84e2bbb-3528-4a3e-bd6a-88a638400069?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
-| [Savvy](https://warmada.com/companies/savvy?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Senior Agent Harness Engineer | NYC Office | Dec 23 | [Apply](https://jobs.ashbyhq.com/savvy/14acb822-9ce3-48b1-9476-3fc215f9c9ef) · [Find the hiring manager](https://warmada.com/job/savvy-senior-agent-harness-engineer-417a9054-97f0-4252-aeb2-029f94ec67e0?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Anthropic](https://warmada.com/companies/anthropic?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Chip Packaging Engineer | San Francisco, CA \| New York City, NY | Dec 17 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5513899008) · [Find the hiring manager](https://warmada.com/job/anthropic-chip-packaging-engineer-8693a2d8-65f1-41e3-849a-261591305f62?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Glossier](https://warmada.com/companies/glossier?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Process &amp; Manufacturing Engineer | New York, NY | Dec 16 | [Apply](https://boards.greenhouse.io/glossier/jobs/8488499?gh_jid=8488499) · [Find the hiring manager](https://warmada.com/job/glossier-process-and-manufacturing-engineer-e9c82aa0-b060-4647-85d3-f5d89508785f?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Normal Computing Corporation](https://warmada.com/companies/normal-computing-corporation?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Hardware Engineer, Analog Design | Mountain View, CA; London, UK; New York, NY | Dec 15 | [Apply](https://jobs.ashbyhq.com/NormalComputing/468572cb-828e-4350-84b0-f49eae30c0ec) · [Find the hiring manager](https://warmada.com/job/normal-computing-corporation-hardware-engineer-analog-design-f71c367f-9593-4f61-939b-049e1250bc4b?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
@@ -23,7 +23,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Clear Street](https://warmada.com/companies/clear-street?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Production Engineer | New York, NY | Dec 14 | [Apply](https://job-boards.greenhouse.io/clearstreet/jobs/8485664) · [Find the hiring manager](https://warmada.com/job/clear-street-production-engineer-2bba414e-4210-462f-802b-07a3aec22ad5?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Elevenlabs](https://warmada.com/companies/elevenlabs?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Safety Engineer (Backend Leaning) | United Kingdom; Dublin, Ireland; Spain; Hungary; New York; Poland; Warsaw; Zurich | Dec 14 | [Apply](https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95) · [Find the hiring manager](https://warmada.com/job/elevenlabs-safety-engineer-backend-leaning-bc60cd3a-7112-47ea-afc4-8a23d0a5ba09?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 
-## San Francisco (23 of 27)
+## San Francisco (23 of 24)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -73,7 +73,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Secretariat](https://warmada.com/companies/secretariat?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Director, Mechanical Engineer | Boston, Massachusetts, United States | Dec 18 | [Apply](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4559904009) · [Find the hiring manager](https://warmada.com/job/secretariat-director-mechanical-engineer-7de3c00a-c6a8-45a6-9e6e-89c1f468eeb6?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Whoop](https://warmada.com/companies/whoop?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Senior Hardware Test Engineer (Manufacturing) | Boston, MA | Dec 16 | [Apply](https://jobs.ashbyhq.com/whoop/b3e945a7-caa4-42da-b6be-74433a4e4558) · [Find the hiring manager](https://warmada.com/job/whoop-senior-hardware-test-engineer-manufacturing-7ff7afcf-fd90-4a17-889b-c7cc70223865?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 
-## Austin (16 of 19)
+## Austin (16 of 17)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Saronic Technologies](https://warmada.com/companies/saronic-technologies?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Senior Mechanical Engineer, Perception Hardware | Austin, TX | Dec 14 | [Apply](https://jobs.ashbyhq.com/saronic/71265a74-1b2e-41ab-9533-098ce455961b) · [Find the hiring manager](https://warmada.com/job/saronic-technologies-senior-mechanical-engineer-perception-hardware-2e6365e2-6a1c-4d88-805e-8ad107d1831e?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Apptronik](https://warmada.com/companies/apptronik?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Mechanical Engineering Technician - Actuation | Austin, TX | Dec 14 | [Apply](https://boards.greenhouse.io/apptronik/jobs/6292393004?gh_jid=6292393004) · [Find the hiring manager](https://warmada.com/job/apptronik-mechanical-engineering-technician-actuation-e0fb6d24-efb4-440a-a182-1ecc5422d1f2?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 
-## Los Angeles (15 of 17)
+## Los Angeles (15)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -152,7 +152,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [GE Vernova](https://warmada.com/companies/ge-vernova?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Test Engineer 2nd shift | Houston | Dec 15 | [Apply](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/Test-Engineer-2nd-shift_R5058676-2) · [Find the hiring manager](https://warmada.com/job/ge-vernova-test-engineer-2nd-shift-84e3aebd-894a-4832-a303-c682b7aaa246?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [X-energy](https://warmada.com/companies/x-energy?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Senior Instrumentation and Controls Engineer | Houston, TX | Dec 15 | [Apply](https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Houston-TX/Senior-Instrumentation-and-Controls-Engineer_R101427-1) · [Find the hiring manager](https://warmada.com/job/x-energy-senior-instrumentation-and-controls-engineer-ed4cb70c-f99b-4154-b5fc-59f933eda41e?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 
-## San Diego (2 of 3)
+## San Diego (2)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Anduril](https://warmada.com/companies/anduril?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Senior Field Manufacturing Engineer, Missiles | Costa Mesa, California, United States; Remote | Dec 17 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5329424007?gh_jid=5329424007) · [Find the hiring manager](https://warmada.com/job/anduril-senior-field-manufacturing-engineer-missiles-0a5b8ad4-34ba-4f4d-b1c0-146c35893c61?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Aya Healthcare](https://warmada.com/companies/aya-healthcare?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Director, Reliability Engineering | Remote, US | Dec 15 | [Apply](https://www.ayahealthcare.com/corporate-careers/jobs/8486628?gh_jid=8486628) · [Find the hiring manager](https://warmada.com/job/aya-healthcare-director-reliability-engineering-8db178fa-4b90-43cd-be76-f7b478a29fcb?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 
-## Elsewhere in the US (407 of 478)
+## Elsewhere in the US (407 of 444)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -270,7 +270,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Zoox](https://warmada.com/companies/zoox?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Senior Motion Systems Integration Engineer | Foster City, CA | Dec 22 | [Apply](https://jobs.lever.co/zoox/bef1c31e-bdab-4d37-8aac-38dc4ecc88ed) · [Find the hiring manager](https://warmada.com/job/zoox-senior-motion-systems-integration-engineer-40ee3770-a59f-46a5-a866-a63c11f27320?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Anduril](https://warmada.com/companies/anduril?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Manufacturing Test Engineer, Drones | Costa Mesa, California, United States | Dec 22 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5334166007?gh_jid=5334166007) · [Find the hiring manager](https://warmada.com/job/anduril-manufacturing-test-engineer-drones-a95a1700-fed6-47fe-abdc-07613125800b?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Anduril](https://warmada.com/companies/anduril?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Electrical Engineer, Manufacturing Test | Costa Mesa, California, United States | Dec 22 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5334165007?gh_jid=5334165007) · [Find the hiring manager](https://warmada.com/job/anduril-electrical-engineer-manufacturing-test-5376d788-8bc9-4853-8ddf-83fa9a0e0a39?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
-| [Xona Space Systems](https://warmada.com/companies/xona-space-systems?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Lead Mechanical Engineer | Burlingame, California | Dec 22 | [Apply](https://jobs.ashbyhq.com/xona-space/b3b6bacc-a1fc-4517-9c3e-d47ce849a923) · [Find the hiring manager](https://warmada.com/job/xona-space-systems-lead-mechanical-engineer-0e768982-91f3-4f86-b7c9-b1663ad5fd2a?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
+| Xona Space Systems | Lead Mechanical Engineer | Burlingame, California | Dec 22 | [Apply](https://jobs.ashbyhq.com/xona-space/b3b6bacc-a1fc-4517-9c3e-d47ce849a923) · [Find the hiring manager](https://warmada.com/job/xona-space-systems-lead-mechanical-engineer-0e768982-91f3-4f86-b7c9-b1663ad5fd2a?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Anduril](https://warmada.com/companies/anduril?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Thermal Engineer | Broomfield, Colorado, United States; Fort Collins, Colorado, United States | Dec 22 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5323604007?gh_jid=5323604007) · [Find the hiring manager](https://warmada.com/job/anduril-thermal-engineer-5e265eea-807d-4a74-98d1-723416c26ad0?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Intel](https://warmada.com/companies/intel?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | Class Test Equipment Engineer | US, Arizona, Phoenix | Dec 22 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Class-Test-Equipment-Engineer_JR0290061) · [Find the hiring manager](https://warmada.com/job/intel-class-test-equipment-engineer-28e15221-1ed4-4858-9cac-0ad30d86e5c4?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
 | [Intel](https://warmada.com/companies/intel?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) | NM Wafer Packaging Manufacturing: Advanced Packaging Module Engineer | US, New Mexico, Albuquerque | Dec 22 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/NM-Wafer-Packaging-Manufacturing--Advanced-Packaging-Module-Engineer_JR0288857) · [Find the hiring manager](https://warmada.com/job/intel-nm-wafer-packaging-manufacturing-advanced-packaging-module-engineer-8c4b7a24-eb82-4e0d-94bc-a55d739b9a86?utm_source=github&utm_medium=list&utm_campaign=hardware-engineering) |
